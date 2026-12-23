@@ -9,6 +9,7 @@ I'm a BS Data Science student at COMSATS University Islamabad. Each week I build
 | Week | Project | Language |
 | --- | --- | --- |
 | 1 | [GPA and CGPA calculator](week-01-gpa-calculator) | Python |
+| 2 | [Expense tracker](week-02-expense-tracker) | Java |
 
 ## Layout
 
