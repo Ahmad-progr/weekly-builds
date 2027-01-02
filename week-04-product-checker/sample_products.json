@@ -1,0 +1,48 @@
+[
+  {
+    "id": "desk-lamp-01",
+    "name": "Foldable Desk Lamp",
+    "price": "$24.99",
+    "image": "https://images.example.com/desk-lamp-01.jpg"
+  },
+  {
+    "id": "steel-bottle-02",
+    "name": "Steel Water Bottle",
+    "price": "18.5 USD",
+    "image": "https://images.example.com/steel-bottle-02.jpg"
+  },
+  {
+    "id": "desk-lamp-01",
+    "name": "Clip-On Reading Lamp",
+    "price": "$15.00",
+    "image": "https://images.example.com/reading-lamp.jpg"
+  },
+  {
+    "id": "travel-mug-03",
+    "name": "Travel Mug",
+    "image": "https://images.example.com/travel-mug-03.jpg"
+  },
+  {
+    "id": "office-chair-04",
+    "name": "Mesh Office Chair",
+    "price": "$1,149.00",
+    "image": "htps://images.example.com/office-chair-04.jpg"
+  },
+  {
+    "name": "Laptop Stand",
+    "price": 32.99,
+    "image": "/images/laptop-stand.jpg"
+  },
+  {
+    "id": "notebook-06",
+    "name": "",
+    "price": "$6.25",
+    "image": "https://images.example.com/notebook 06.jpg"
+  },
+  {
+    "id": "cable-box-07",
+    "name": "Cable Organiser Box",
+    "price": "$1299.00",
+    "image": "https://images.example.com/cable-box-07.webp?w=800"
+  }
+]

@@ -11,6 +11,7 @@ I'm a BS Data Science student at COMSATS University Islamabad. Each week I build
 | 1 | [GPA and CGPA calculator](week-01-gpa-calculator) | Python |
 | 2 | [Expense tracker](week-02-expense-tracker) | Java |
 | 3 | [Daily AQI Tracker](week-03-aqi-tracker) | Python |
+| 4 | [Product file checker](week-04-product-checker) | Python |
 
 ## Layout
 
